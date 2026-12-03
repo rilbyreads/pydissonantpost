@@ -39,20 +39,30 @@ void xor_checksum() {
     (void)checksum;
 }
 
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int sable_thicket();
-extern "C" void calm_signal();
-extern "C" void cedar_hollow();
-extern "C" void silver_maple();
-extern "C" void brisk_spruce();
+extern "C" void silver_cove();
+extern "C" void golden_signal();
 
 int main() {
     least_multiple();
     fibonacci_step();
     gcd_triple();
     xor_checksum();
-    calm_signal();
-    cedar_hollow();
-    silver_maple();
-    brisk_spruce();
+    shift_left();
+    shift_right();
+    silver_cove();
+    golden_signal();
     return sable_thicket();
 }
