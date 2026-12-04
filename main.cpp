@@ -1,18 +1,6 @@
 #include <string>
 #include <vector>
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void fibonacci_step() {
     int f0 = 0, f1 = 1;
     for (int i = 0; i < 10; ++i) {
@@ -32,13 +20,6 @@ void gcd_triple() {
     (void)g;
 }
 
-void xor_checksum() {
-    int values[4] = {12, 7, 25, 40};
-    int checksum = 0;
-    for (int i = 0; i < 4; ++i) checksum ^= values[i];
-    (void)checksum;
-}
-
 void shift_left() {
     unsigned int n = 7u;
     unsigned int shifted = n << 4;
@@ -52,17 +33,15 @@ void shift_right() {
 }
 
 extern "C" int sable_thicket();
-extern "C" void silver_cove();
-extern "C" void golden_signal();
+extern "C" void swift_delta();
+extern "C" void prime_prism();
 
 int main() {
-    least_multiple();
     fibonacci_step();
     gcd_triple();
-    xor_checksum();
     shift_left();
     shift_right();
-    silver_cove();
-    golden_signal();
+    swift_delta();
+    prime_prism();
     return sable_thicket();
 }
