@@ -32,16 +32,41 @@ void shift_right() {
     (void)shifted;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
 extern "C" int sable_thicket();
-extern "C" void swift_delta();
-extern "C" void prime_prism();
+extern "C" void vivid_harbor();
+extern "C" void prime_thicket();
+extern "C" void bright_prism();
+extern "C" void bright_grove();
 
 int main() {
     fibonacci_step();
     gcd_triple();
     shift_left();
     shift_right();
-    swift_delta();
-    prime_prism();
+    least_multiple();
+    xor_checksum();
+    vivid_harbor();
+    prime_thicket();
+    bright_prism();
+    bright_grove();
     return sable_thicket();
 }
